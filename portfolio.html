@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Portofolio Pribadi - Inggrias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">PORTOFOLIO<span>.</span></h2>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <ul id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="portfolio-header">
+            <p class="intro">KARYA DAN PROYEK SAYA</p>
+            <h1>My <span>Portfolio</span></h1>
+            <p class="description">
+                Berikut adalah 5 proyek dan tugas kuliah yang menggambarkan proses belajar saya
+                dalam bidang pengembangan web, sistem informasi, dan desain digital.
+            </p>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua Proyek (5)</button>
+                <button class="filter-btn" data-filter="web">Pengembangan Web</button>
+                <button class="filter-btn" data-filter="desain">Desain & Sistem</button>
+            </div>
+        </section>
+
+        <section class="highlights" id="projectGrid">
+
+            <div class="card-box project-item" data-category="web">
+                <h3>PROJECT 01 · WEB</h3>
+                <h2>Website Portofolio Pribadi</h2>
+                <p>
+                    Pembuatan website portofolio responsif menggunakan HTML, CSS,
+                    Bootstrap Grid, dan JavaScript interaktif.
+                </p>
+                <span class="tag">HTML • CSS • JS</span>
+            </div>
+
+            <div class="card-box project-item" data-category="web">
+                <h3>PROJECT 02 · WEB</h3>
+                <h2>Sistem Informasi Pemesanan Ruangan</h2>
+                <p>
+                    Perancangan antarmuka web pemesanan ruangan kampus berbasis HTML,
+                    CSS, dan JavaScript untuk memudahkan jadwal penggunaan kelas.
+                </p>
+                <span class="tag">Web App • UI</span>
+            </div>
+
+            <div class="card-box project-item" data-category="web">
+                <h3>PROJECT 03 · WEB</h3>
+                <h2>Kalkulator SPK Metode SAW</h2>
+                <p>
+                    Aplikasi web sistem pendukung keputusan menggunakan metode Simple
+                    Additive Weighting (SAW) untuk pemilihan smartphone terbaik.
+                </p>
+                <span class="tag">JavaScript • SPK</span>
+            </div>
+
+            <div class="card-box project-item" data-category="desain">
+                <h3>PROJECT 04 · DESAIN</h3>
+                <h2>Desain Presentasi & Branding</h2>
+                <p>
+                    Penyusunan materi presentasi akademis dan materi edukasi digital
+                    dengan tata letak terstruktur serta pemilihan warna yang harmonis.
+                </p>
+                <span class="tag">Canva • Pitch Deck</span>
+            </div>
+
+            <div class="card-box project-item" data-category="desain">
+                <h3>PROJECT 05 · SISTEM</h3>
+                <h2>Pemodelan Proses Bisnis (BPMN)</h2>
+                <p>
+                    Analisis alur sistem dan visualisasi diagram alur kerja menggunakan
+                    standar BPMN serta penyajian grafik data yang mudah dipahami.
+                </p>
+                <span class="tag">BPMN • Analisis Data</span>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Inggrias Wuning Ambarwati | Portofolio Pribadi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

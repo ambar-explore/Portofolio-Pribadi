@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Portofolio Pribadi - Inggrias</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">PORTOFOLIO<span>.</span></h2>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <ul id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <p class="intro">HALO, SELAMAT DATANG!</p>
+
+                <h1>Saya <span>Inggrias Wuning Ambarwati</span></h1>
+
+                <h2>Mahasiswa Sistem Informasi & Pembelajar Digital</h2>
+
+                <p class="description">
+                    Saya memiliki ketertarikan pada teknologi, analisis sistem,
+                    desain, dan pengembangan website. Website ini merupakan ruang
+                    untuk mengenal profil saya, melihat keterampilan, dan menjelajahi
+                    berbagai karya serta tugas proyek yang telah saya buat.
+                </p>
+
+                <div class="buttons">
+                    <a href="portfolio.html" class="btn">Lihat 5+ Karya</a>
+                    <a href="contact.html" class="btn btn-outline">Hubungi Saya</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-circle">
+                    <img src="foto-profil.jpg" alt="Foto Profil Inggrias" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <span class="fallback-initial" style="display:none;">I</span>
+                </div>
+                <p>CREATIVE • LEARNING • GROWING</p>
+            </div>
+        </section>
+
+        <section class="highlights">
+            <div class="card-box">
+                <h3>01</h3>
+                <h2>Tentang Saya</h2>
+                <p>Kenali latar belakang pendidikan Sistem Informasi dan minat saya.</p>
+                <a href="about.html">Selengkapnya →</a>
+            </div>
+
+            <div class="card-box">
+                <h3>02</h3>
+                <h2>Karya Pilihan</h2>
+                <p>Jelajahi 5 proyek website, desain, dan analisis data saya.</p>
+                <a href="portfolio.html">Jelajahi karya →</a>
+            </div>
+
+            <div class="card-box">
+                <h3>03</h3>
+                <h2>Kontak & Kolaborasi</h2>
+                <p>Terhubung langsung untuk diskusi tugas atau kolaborasi proyek.</p>
+                <a href="contact.html">Kirim pesan →</a>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <p class="intro">KEMAMPUAN & KOMPETENSI</p>
+                <h2>Keterampilan <span>Saya</span></h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span><i class="bi bi-code-slash"></i> HTML5 & CSS3</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span><i class="bi bi-filetype-js"></i> JavaScript Dasar & DOM</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span><i class="bi bi-palette"></i> Desain Presentasi & Canva</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="skill-card">
+                        <div class="skill-info">
+                            <span><i class="bi bi-file-earmark-spreadsheet"></i> Microsoft Office & Analisis Data</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Inggrias Wuning Ambarwati | Portofolio Pribadi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,532 @@
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fa;
+    color: #162133;
+    line-height: 1.6;
+}
+
+/* Animasi Gradasi Silver Platinum Bergerak */
+@keyframes metallicShine {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes metallicRingSpin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Navigasi */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #d7e0ec;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #162133;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #495870;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #274472;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid #d7e0ec;
+    font-size: 22px;
+    padding: 4px 10px;
+    color: #162133;
+    cursor: pointer;
+}
+
+/* Teks Metallic Bergerak (Navy Steel & Silver Platinum) */
+.hero h1 span,
+.portfolio-header h1 span,
+.section-header h2 span,
+.logo span {
+    background: linear-gradient(
+        90deg,
+        #1e3458 0%,
+        #6c82a3 22%,
+        #d9e2ec 40%,
+        #2c4875 60%,
+        #b0becf 80%,
+        #1e3458 100%
+    );
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: metallicShine 4.5s linear infinite;
+}
+
+/* Bagian Utama (Hero) */
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 25px;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    max-width: 580px;
+}
+
+.intro {
+    color: #3d5a80;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1, .portfolio-header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    color: #162133;
+}
+
+.hero h2 {
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #334563;
+}
+
+.description {
+    color: #52637d;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* Tombol Utama Midnight Navy & Kilau Silver Platinum */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: linear-gradient(
+        110deg,
+        #111c2e 0%,
+        #263f66 28%,
+        #b8c7d9 45%,
+        #1e3458 62%,
+        #111c2e 100%
+    );
+    background-size: 250% auto;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    border: 1px solid #486591;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: metallicShine 5s ease-in-out infinite;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(22, 33, 51, 0.25);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #162133;
+    border: 1px solid #162133;
+    animation: none;
+}
+
+.btn-outline:hover {
+    background: #1e3458;
+    border-color: #1e3458;
+    color: #ffffff;
+}
+
+/* Foto Profil dengan Cincin Silver Platinum Berputar */
+.hero-image {
+    text-align: center;
+}
+
+.profile-circle {
+    position: relative;
+    z-index: 1;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: #dce4ee;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    box-shadow: 0 12px 28px rgba(22, 33, 51, 0.14);
+}
+
+.profile-circle::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    z-index: -1;
+    background: conic-gradient(
+        from 0deg,
+        #1b2e4b,
+        #ffffff,
+        #7f95b3,
+        #eef3f8,
+        #27426b,
+        #1b2e4b
+    );
+    animation: metallicRingSpin 6s linear infinite;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 15%; /* Geser ke 0% (paling atas) atau 25% sesuai posisi wajah */
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+}
+
+.profile-circle .fallback-initial {
+    font-family: Georgia, serif;
+    font-size: 140px;
+    color: #27426b;
+}
+
+.hero-image p {
+    margin-top: 18px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #5c6e8a;
+}
+
+/* Detail About */
+.about-details {
+    margin-top: 25px;
+    display: grid;
+    gap: 15px;
+}
+
+.detail-item {
+    background-color: #ffffff;
+    border-left: 3px solid #3d5a80;
+    padding: 15px 18px;
+}
+
+.detail-item h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+    color: #162133;
+}
+
+.detail-item p {
+    font-size: 14px;
+    color: #52637d;
+}
+
+/* Kartu Informasi, Proyek & Kontak */
+.highlights {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card-box {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    background-color: #ffffff;
+    border: 1px solid #d7e0ec;
+    transition: 0.3s;
+}
+
+.card-box::before,
+.skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        #536e96 25%,
+        #eef3f8 50%,
+        #536e96 75%,
+        transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: metallicShine 3.5s linear infinite;
+}
+
+.card-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 26px rgba(22, 33, 51, 0.1);
+}
+
+.card-box h3 {
+    color: #3d5a80;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.card-box h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #162133;
+}
+
+.card-box p {
+    color: #52637d;
+    font-size: 13.5px;
+    margin-bottom: 15px;
+}
+
+.card-box a {
+    color: #274472;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 11px;
+    background-color: #e6ecf5;
+    color: #274472;
+    padding: 4px 10px;
+    border-radius: 3px;
+}
+
+/* Tombol Salin Email di Halaman Contact */
+.contact-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.copy-btn {
+    padding: 5px 12px;
+    font-size: 11px;
+    background-color: #e6ecf5;
+    border: 1px solid #c5d1e2;
+    color: #1e3458;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.copy-btn:hover {
+    background-color: #1e3458;
+    color: #ffffff;
+}
+
+/* Section Skills */
+.skills-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 25px 90px;
+}
+
+.section-header {
+    margin-bottom: 35px;
+}
+
+.section-header h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #162133;
+}
+
+.skill-card {
+    position: relative;
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid #d7e0ec;
+    padding: 22px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #162133;
+}
+
+.skill-track {
+    width: 100%;
+    height: 8px;
+    background-color: #dce4ee;
+    overflow: hidden;
+    border-radius: 999px;
+}
+
+.skill-fill {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #1e3458 0%,
+        #d9e2ec 35%,
+        #486591 65%,
+        #f4f7fa 85%,
+        #1e3458 100%
+    );
+    background-size: 220% auto;
+    animation: metallicShine 4s linear infinite;
+}
+
+/* Header Portfolio & Filter */
+.portfolio-header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px 40px;
+}
+
+.filter-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    background-color: #ffffff;
+    border: 1px solid #c5d1e2;
+    color: #495870;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: linear-gradient(90deg, #1e3458, #8ea2bf, #1e3458);
+    background-size: 200% auto;
+    border-color: #274472;
+    color: #ffffff;
+    font-weight: bold;
+    animation: metallicShine 4s linear infinite;
+}
+
+/* Footer */
+footer {
+    padding: 22px;
+    text-align: center;
+    background-color: #111c2e;
+    color: #e6ecf5;
+    font-size: 12px;
+}
+
+/* Responsif Mobile & Tablet */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 15px;
+        gap: 14px;
+    }
+
+    .navbar ul.show {
+        display: flex;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 25px;
+    }
+
+    .hero h1, .portfolio-header h1 {
+        font-size: 36px;
+    }
+
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .about-details {
+        text-align: left;
+    }
+
+    .profile-circle {
+        width: 210px;
+        height: 210px;
+    }
+
+    .highlights {
+        grid-template-columns: 1fr;
+    }
+}
